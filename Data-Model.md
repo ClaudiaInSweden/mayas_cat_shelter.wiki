@@ -4,13 +4,9 @@ I will use this page to draft ideas around my PP4 project.
 
 **Model Cats**
 * id - Integer(primary_key)
-
 * name - CharField(20)
-
 * born - DateField(MM,YYYY)
-
 * gender - Checkbox(male/female)
-
 * description - TextField
 * image - InsertPicture
 * status - Integer(draft=0, published=1)
